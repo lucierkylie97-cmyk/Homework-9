@@ -1,0 +1,32 @@
+#Title: My Simple Portrait
+#Create Head
+draw_circle(center_x,Center_y,radius)# large circle for Head
+#Create Eyes
+draw_circle(eye1_x,eye1_y,radius)#lefteye
+draw_circle(eye2_x,eye2_y,radius)#Righteye
+#Create Mouth
+draw_ellipse(Mouth_x,Mouth_y,width,height)#Ellipse for Mouth
+#Create Neck and Body
+draw_rectangle(neck_x,neck_y,width,height)#Body
+#Create Hands
+draw_square(Hand1_x,hand1_y,size)#left hand
+draw_square(hand2_x,hand2_y,size)#right hand
+#Create Nose
+draw_triangle(nose_x1,nose_y1,nose_x2,nose_y2,nose_x3,nose_y3)#Nose
+#Add Hair
+draw_lines(hair_start_x,hair_start_y,hair_end_x,hair_end_y)#Hair
+#Add Ears
+draw_semi_circle(ear1_x,ear1_y,radius)#Left Ear
+draw_semi_circle(ear2_x,ear2_y,radius)#Right Ear
+#Final Touches
+add_details()#Details like eyebrows, freckles, etc.
+#Coloring
+fill_color(head_color)#Head Color
+fill_color(eye_color)#Eye Color
+fill_color(mouth_color)#Mouth Color
+fill_color(body_color)#Body Color
+fill_color(hair_color)#Hair Color
+fill_color(ear_color)#Ear Color
+#Save Portrait
+save_image("My_Simple_Portrait.png")
+#End of Code
